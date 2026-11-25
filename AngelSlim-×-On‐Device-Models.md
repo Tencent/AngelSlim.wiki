@@ -82,7 +82,7 @@ By purpose these fall into three classes:
 
 ### 2.1 Hy4-flash — the on-device flagship, with the broadest coverage
 
-**Repository**: [AngelSlim/Hy4-flash-GGUF](https://huggingface.co/AngelSlim/Hy4-flash-GGUF) ｜ base model [tencent/Hy4-flash](https://huggingface.co/tencent/Hy4-flash) ｜ [Chinese model card](https://huggingface.co/AngelSlim/Hy4-flash-GGUF/blob/main/README_CN.md)
+**Repository**: [AngelSlim/Hy4-flash-GGUF](https://huggingface.co/AngelSlim/Hy4-flash-GGUF) ｜ base model [tencent/Hy4-flash](https://huggingface.co/tencent/Hy4-flash) ｜ [CN model card](https://huggingface.co/AngelSlim/Hy4-flash-GGUF/blob/main/README_CN.md)
 
 This is the most thoroughly engineered release we have: 410.27 GiB of BF16 weights down to 125.73 GiB in the smallest IQ2-AH build (about 3.26:1), with **separate deployment guides and patches for three classes of on-device hardware**.
 
@@ -116,7 +116,7 @@ We prepared dedicated deployment guides for each kind of hardware, with the full
 
 ### 2.2 Hy4 (A49B) — the multimodal flagship
 
-**Repository**: [AngelSlim/Hy4-GGUF](https://huggingface.co/AngelSlim/Hy4-GGUF) ｜ base model [tencent/Hy4](https://huggingface.co/tencent/Hy4) ｜ [Chinese model card](https://huggingface.co/AngelSlim/Hy4-GGUF/blob/main/README_zh.md)
+**Repository**: [AngelSlim/Hy4-GGUF](https://huggingface.co/AngelSlim/Hy4-GGUF) ｜ base model [tencent/Hy4](https://huggingface.co/tencent/Hy4) ｜ [CN model card](https://huggingface.co/AngelSlim/Hy4-GGUF/blob/main/README_zh.md)
 
 `HYV4VLForConditionalGeneration`, 256 routed experts, 78 layers, with the vision encoder packaged separately as an mmproj file.
 
